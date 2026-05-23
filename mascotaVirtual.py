@@ -18,11 +18,11 @@ while energia > 0:
         felicidad = felicidad + 20
         print(f"{nombre} esta cansado pero feliz de jugar contigo")
     elif opcion == "3":
-        print("     /\__                    /\_/\   ")
-        print("    (    @\___              ( o.o )  ")
-        print("    /         O               >^<    ")
-        print("   /     (____/                      ")
-        print("   /_____/                           ")
+        print("     /\__                     ")
+        print("    (    @\___                ")
+        print("    /         O               ")
+        print("   /     (____/               ")
+        print("   /_____/                    ")
         print(f"Energia: {energia}")
         print(f"Felicidad: {felicidad}")
     elif opcion == "4":
